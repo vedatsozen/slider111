@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SLIDER</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header class="relative h-screen w-screen overflow-hidden snap-x snap-mandatory">
+    
+        <div class="slidercontainer h-full bg-red-500 w-full flex flex-row">
+            <div class="h-full min-w-full flex flex-col justify-center items-center relative gap-4">
+                <h1 class="z-20 text-5xl bg-black/50 text-white p-4">Slide 1</h1>
+                <p class="z-20 text-normal bg-black/50 text-white p-4 text-center">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo et culpa corporis error sed numquam neque voluptatem ea fuga facere.</p>
+
+                <img src="imgs/slide1.jpg" class="absolute top-0 left-0 h-full w-full object-cover">
+            </div>
+            <div class="h-full min-w-full flex flex-col justify-center items-center relative">
+                 <h1 class="z-20 text-5xl bg-black/50 text-white p-4">Slide 2</h1>
+                <p class="z-20 text-normal bg-black/50 text-white p-4 text-center">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo et culpa corporis error sed numquam neque voluptatem ea fuga facere.</p>
+
+                <img src="imgs/slide2.jpg" class="absolute top-0 left-0 h-full w-full object-cover">
+            </div>
+            <div class="h-full min-w-full flex flex-col justify-center items-center relative">
+                 <h1 class="z-20 text-5xl bg-black/50 text-white p-4">Slide 3</h1>
+                <p class="z-20 text-normal bg-black/50 text-white p-4 text-center">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo et culpa corporis error sed numquam neque voluptatem ea fuga facere.</p>
+
+                <img src="imgs/slide3.jpg" class="absolute top-0 left-0 h-full w-full object-cover">
+            </div>
+            
+        </div>
+
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 text-2xl text-white">
+            <button id="btn1" class="border-2 py-2 px-4 h-12 w-12">1</button>
+            <button id="btn2" class="border-2 py-2 px-4 h-12 w-12">2</button>
+            <button id="btn3" class="border-2 py-2 px-4 h-12 w-12">3</button>
+        </div>
+
+    </header>
+
+    <script>
+        $(document).ready(function() {
+                $("#btn1").click(function() {
+                    $(".slidercontainer").css("transform", "translateX(0)");
+                });
+                $("#btn2").click(function() {
+                    $(".slidercontainer").css("transform", "translateX(-100%)");
+                });
+                $("#btn3").click(function() {
+                    $(".slidercontainer").css("transform", "translateX(-200%)");
+                });
+        })
+    </script>
+
+  
+</body>
+</html>
